@@ -1,2 +1,2 @@
-# Frontend-course-Andre-Iacono
-Here is where i put the exercises of the André Iacono course.
+# Cruso Front-End JavaScript da Udemy André Iacono
+Aqui é onde coloco os exercicios do curso
